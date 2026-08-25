@@ -1,0 +1,20 @@
+{
+  "locale": { "message": "en" },
+  "extensionName": { "message": "SkipCue — Auto Ad Skip Button" },
+  "extensionDescription": { "message": "Automatically activates YouTube's Skip Ad button when it becomes available." },
+  "extensionActionTitle": { "message": "SkipCue" },
+  "popupTitle": { "message": "SkipCue" },
+  "popupSubtitle": { "message": "For YouTube ads" },
+  "popupStatus": { "message": "STATUS" },
+  "popupActive": { "message": "Active" },
+  "popupPaused": { "message": "Paused" },
+  "popupToggleLabel": { "message": "Enable automatic skipping" },
+  "popupAutomatic": { "message": "Automatic skipping" },
+  "popupWhenAvailable": { "message": "When the Skip Ad button appears" },
+  "popupAdsSkipped": { "message": "ads skipped" },
+  "popupBrowserOnly": { "message": "On this browser" },
+  "popupTotalSkipped": { "message": "ADS SKIPPED" },
+  "popupCountDescription": { "message": "Saved clicks on this browser" },
+  "popupExplanation": { "message": "Skips only when YouTube makes its Skip Ad button available." },
+  "popupLocalOnly": { "message": "Local only" }
+}

@@ -1,0 +1,20 @@
+{
+  "locale": { "message": "ru" },
+  "extensionName": { "message": "SkipCue — Auto Ad Skip Button" },
+  "extensionDescription": { "message": "Автоматически нажимает кнопку пропуска рекламы, когда YouTube делает её доступной." },
+  "extensionActionTitle": { "message": "SkipCue" },
+  "popupTitle": { "message": "SkipCue" },
+  "popupSubtitle": { "message": "Для рекламы YouTube" },
+  "popupStatus": { "message": "СТАТУС" },
+  "popupActive": { "message": "Работает" },
+  "popupPaused": { "message": "На паузе" },
+  "popupToggleLabel": { "message": "Включить автоматический пропуск" },
+  "popupAutomatic": { "message": "Автоматический пропуск" },
+  "popupWhenAvailable": { "message": "Когда появляется кнопка пропуска" },
+  "popupAdsSkipped": { "message": "реклам пропущено" },
+  "popupBrowserOnly": { "message": "В этом браузере" },
+  "popupTotalSkipped": { "message": "ПРОПУЩЕНО" },
+  "popupCountDescription": { "message": "Сохранённые нажатия в этом браузере" },
+  "popupExplanation": { "message": "Срабатывает только после появления штатной кнопки пропуска YouTube." },
+  "popupLocalOnly": { "message": "Только локально" }
+}

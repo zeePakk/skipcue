@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Content script harness</title>
+    <script src="chrome-mock.js"></script>
+    <script>
+      window.__skipClickEvents = 0;
+      document.addEventListener("click", (event) => {
+        if (event.target.closest(".ytp-skip-ad-button")) {
+          window.__skipClickEvents += 1;
+          document.documentElement.setAttribute("data-mock-click-events", String(window.__skipClickEvents));
+        }
+      });
+    </script>
+    <script src="../content.js" defer></script>
+  </head>
+  <body>
+    <div class="html5-video-player ad-showing">
+      <video></video>
+      <button class="ytp-skip-ad-button" type="button" style="width: 120px; height: 40px;">
+        Skip Ad
+      </button>
+    </div>
+  </body>
+</html>

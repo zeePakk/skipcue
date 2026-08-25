@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Content script end-card harness</title>
+    <script src="chrome-mock.js"></script>
+    <script>
+      window.__skipClickEvents = 0;
+
+      document.addEventListener("click", (event) => {
+        const button = event.target.closest(".ytp-skip-ad-button");
+        if (!button) return;
+
+        window.__skipClickEvents += 1;
+        document.documentElement.setAttribute(
+          "data-mock-click-events",
+          String(window.__skipClickEvents)
+        );
+
+        if (window.__skipClickEvents === 1) {
+          button.textContent = "Skip end card";
+          document.documentElement.setAttribute("data-mock-phase", "end-card");
+        } else {
+          button.remove();
+          document.querySelector(".html5-video-player")?.classList.remove("ad-showing");
+          document.documentElement.setAttribute("data-mock-phase", "content");
+        }
+      });
+    </script>
+    <script src="../content.js" defer></script>
+  </head>
+  <body>
+    <div class="html5-video-player ad-showing">
+      <video></video>
+      <button class="ytp-skip-ad-button" type="button" style="width: 120px; height: 40px;">
+        Skip Ad
+      </button>
+    </div>
+  </body>
+</html>
