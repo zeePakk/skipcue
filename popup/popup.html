@@ -32,7 +32,7 @@
           </div>
 
           <label class="switch">
-            <input id="enabled" type="checkbox" checked aria-label="Enable automatic skipping">
+            <input id="enabled" type="checkbox" aria-label="Enable automatic skipping">
             <span class="switch-track" aria-hidden="true"></span>
           </label>
         </div>
@@ -46,11 +46,16 @@
             <span data-i18n="popupBrowserOnly">On this browser</span>
           </div>
         </div>
+        <div class="page-status" role="status">
+          <p class="control-title" data-i18n="popupPageStatus">On this tab</p>
+          <p id="page-status-text" class="control-copy">Checking…</p>
+        </div>
       </section>
+      <p class="native-notice" data-i18n="popupNativeNotice">Experimental browser input. Chrome shows a debugger notice while clicking. The debugger permission can access page contents; this build limits its use to the active YouTube tab. No guarantee of compatibility with YouTube.</p>
     </main>
 
     <footer>
-      <span id="version">v2.0.1</span>
+      <span id="version">v3.0.2</span>
       <span class="local-badge" data-i18n="popupLocalOnly">Local only</span>
     </footer>
   </body>

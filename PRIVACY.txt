@@ -1,0 +1,21 @@
+SkipCue Native 3.0.2 — privacy and access
+
+Stored locally: the enabled setting and the number of delivered browser clicks.
+Read transiently: the selected tab's current URL and minimized state, its top-frame URL, visible
+player controls, media source identity/time, viewport coordinates, and
+content-script document identifiers. Media source/time is read only to notice
+ad transitions; it is never modified, stored, or transmitted.
+URLs, video titles, cookies, account information and history are not stored or
+sent to a server. There are no analytics, external requests, or remote code.
+
+The required debugger permission is broader than the extension's intended use:
+it can inspect and change page contents. This implementation permits only
+short sessions on the selected visible YouTube tab, using Page.getFrameTree and
+Input.dispatchMouseEvent. It does not collect network traffic or run injected
+page JavaScript through the debugger. It detaches after each input request.
+The current URL is confirmed through a document-scoped message after in-page
+navigation. Diagnostic reason/stage codes stay in memory and do not contain
+URLs or page titles. The extension does not activate browser windows.
+
+The extension starts disabled. If the user cancels Chrome's debugging notice,
+or a recognized YouTube blocking warning appears, automatic input is disabled.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.2 — Native build
+
+- Uses the Chrome input API to activate a visible Skip Ad button and records delivered clicks.
+- Revalidates the current document after in-page navigation between videos.
+- Keeps the selected video eligible in a visible, unfocused window and pauses input in a minimized window or background tab.
+
 ## 2.0.1 — 2026-08-25
 
 - Re-clicks a visible Skip button when YouTube reuses it for an ad end card.

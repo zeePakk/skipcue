@@ -1,20 +1,161 @@
 {
-  "locale": { "message": "en" },
-  "extensionName": { "message": "SkipCue — Auto Ad Skip Button" },
-  "extensionDescription": { "message": "Automatically activates YouTube's Skip Ad button when it becomes available." },
-  "extensionActionTitle": { "message": "SkipCue" },
-  "popupTitle": { "message": "SkipCue" },
-  "popupSubtitle": { "message": "For YouTube ads" },
-  "popupStatus": { "message": "STATUS" },
-  "popupActive": { "message": "Active" },
-  "popupPaused": { "message": "Paused" },
-  "popupToggleLabel": { "message": "Enable automatic skipping" },
-  "popupAutomatic": { "message": "Automatic skipping" },
-  "popupWhenAvailable": { "message": "When the Skip Ad button appears" },
-  "popupAdsSkipped": { "message": "ads skipped" },
-  "popupBrowserOnly": { "message": "On this browser" },
-  "popupTotalSkipped": { "message": "ADS SKIPPED" },
-  "popupCountDescription": { "message": "Saved clicks on this browser" },
-  "popupExplanation": { "message": "Skips only when YouTube makes its Skip Ad button available." },
-  "popupLocalOnly": { "message": "Local only" }
+  "locale": {
+    "message": "en"
+  },
+  "extensionName": {
+    "message": "SkipCue Native — Chrome Click"
+  },
+  "extensionDescription": {
+    "message": "Clicks YouTube's visible Skip button through Chrome input. Experimental; requires debugger access and starts disabled."
+  },
+  "extensionActionTitle": {
+    "message": "SkipCue Native"
+  },
+  "popupTitle": {
+    "message": "SkipCue Native"
+  },
+  "popupSubtitle": {
+    "message": "Experimental Chrome input"
+  },
+  "popupStatus": {
+    "message": "STATUS"
+  },
+  "popupActive": {
+    "message": "Active"
+  },
+  "popupPaused": {
+    "message": "Paused"
+  },
+  "popupToggleLabel": {
+    "message": "Enable automatic skipping"
+  },
+  "popupAutomatic": {
+    "message": "Automatic skipping"
+  },
+  "popupWhenAvailable": {
+    "message": "When the Skip Ad button appears"
+  },
+  "popupAdsSkipped": {
+    "message": "browser clicks sent"
+  },
+  "popupBrowserOnly": {
+    "message": "On this browser"
+  },
+  "popupTotalSkipped": {
+    "message": "BROWSER CLICKS"
+  },
+  "popupCountDescription": {
+    "message": "Delivered clicks, not verified skips"
+  },
+  "popupExplanation": {
+    "message": "Skips only when YouTube makes its Skip Ad button available."
+  },
+  "popupLocalOnly": {
+    "message": "Local only"
+  },
+  "popupPageStatus": {
+    "message": "On this tab"
+  },
+  "popupChecking": {
+    "message": "Checking…"
+  },
+  "popupDiagnosticPaused": {
+    "message": "Automatic skipping is off"
+  },
+  "popupNavigating": {
+    "message": "Waiting for the video page"
+  },
+  "popupBackground": {
+    "message": "The video tab is hidden or minimized"
+  },
+  "popupNoPlayer": {
+    "message": "Video player not found yet"
+  },
+  "popupNoAd": {
+    "message": "No active ad detected"
+  },
+  "popupClickSent": {
+    "message": "Click sent — waiting for the ad to end"
+  },
+  "popupIgnored": {
+    "message": "The ad is still playing after the clicks"
+  },
+  "popupStorageError": {
+    "message": "Settings error — reload the extension"
+  },
+  "popupRefresh": {
+    "message": "Open YouTube and refresh the tab"
+  },
+  "popupWaiting": {
+    "message": "Waiting for the Skip button"
+  },
+  "popupHidden": {
+    "message": "Skip button is hidden"
+  },
+  "popupCovered": {
+    "message": "Another element covers the Skip button"
+  },
+  "popupDisabled": {
+    "message": "Skip button is not enabled yet"
+  },
+  "popupOffscreen": {
+    "message": "Skip button is outside the visible area"
+  },
+  "popupPointerDisabled": {
+    "message": "Skip button cannot receive clicks yet"
+  },
+  "popupCountdown": {
+    "message": "Waiting for the countdown"
+  },
+  "popupNativeSending": {
+    "message": "Sending a browser input event"
+  },
+  "popupDebuggerUnavailable": {
+    "message": "Chrome input is unavailable. Close DevTools, then switch this extension off and on."
+  },
+  "popupNativeError": {
+    "message": "Browser input failed. Automatic attempts have stopped."
+  },
+  "popupBlocked": {
+    "message": "YouTube blocked playback. Automatic input has been turned off."
+  },
+  "popupNativeNotice": {
+    "message": "Experimental browser input. Chrome shows a debugger notice while clicking. The broad debugger permission can read and change pages; this build uses it only on a visible, selected YouTube tab. It does not activate windows. Compatibility with YouTube is not guaranteed."
+  },
+  "popupRetrying": {
+    "message": "Temporary input failure — retrying shortly"
+  },
+  "popupSettling": {
+    "message": "Skip button found — preparing the click"
+  },
+  "popupInactiveTab": {
+    "message": "Another tab is selected in this window"
+  },
+  "popupMinimized": {
+    "message": "The video window is minimized"
+  },
+  "popupPageLoading": {
+    "message": "Waiting for the page to finish loading"
+  },
+  "popupPageChanged": {
+    "message": "The page changed — checking the new video"
+  },
+  "popupStaleControl": {
+    "message": "The button changed — checking it again"
+  },
+  "popupDiscardedTab": {
+    "message": "Chrome unloaded this tab — reload it"
+  },
+  "popupNotYouTube": {
+    "message": "The selected page is no longer YouTube"
+  },
+  "popupVerificationTimeout": {
+    "message": "The page did not respond to the button check"
+  },
+  "popupScriptUnavailable": {
+    "message": "The page connection was lost — refresh YouTube"
+  },
+  "popupVersionMismatch": {
+    "message": "Reload the extension, then refresh YouTube"
+  }
 }

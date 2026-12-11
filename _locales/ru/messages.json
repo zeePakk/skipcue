@@ -1,20 +1,161 @@
 {
-  "locale": { "message": "ru" },
-  "extensionName": { "message": "SkipCue — Auto Ad Skip Button" },
-  "extensionDescription": { "message": "Автоматически нажимает кнопку пропуска рекламы, когда YouTube делает её доступной." },
-  "extensionActionTitle": { "message": "SkipCue" },
-  "popupTitle": { "message": "SkipCue" },
-  "popupSubtitle": { "message": "Для рекламы YouTube" },
-  "popupStatus": { "message": "СТАТУС" },
-  "popupActive": { "message": "Работает" },
-  "popupPaused": { "message": "На паузе" },
-  "popupToggleLabel": { "message": "Включить автоматический пропуск" },
-  "popupAutomatic": { "message": "Автоматический пропуск" },
-  "popupWhenAvailable": { "message": "Когда появляется кнопка пропуска" },
-  "popupAdsSkipped": { "message": "реклам пропущено" },
-  "popupBrowserOnly": { "message": "В этом браузере" },
-  "popupTotalSkipped": { "message": "ПРОПУЩЕНО" },
-  "popupCountDescription": { "message": "Сохранённые нажатия в этом браузере" },
-  "popupExplanation": { "message": "Срабатывает только после появления штатной кнопки пропуска YouTube." },
-  "popupLocalOnly": { "message": "Только локально" }
+  "locale": {
+    "message": "ru"
+  },
+  "extensionName": {
+    "message": "SkipCue Native — нажатие Chrome"
+  },
+  "extensionDescription": {
+    "message": "Нажимает доступную кнопку пропуска на YouTube через ввод Chrome. Экспериментальная версия с доступом debugger."
+  },
+  "extensionActionTitle": {
+    "message": "SkipCue Native"
+  },
+  "popupTitle": {
+    "message": "SkipCue Native"
+  },
+  "popupSubtitle": {
+    "message": "Экспериментальный ввод Chrome"
+  },
+  "popupStatus": {
+    "message": "СТАТУС"
+  },
+  "popupActive": {
+    "message": "Работает"
+  },
+  "popupPaused": {
+    "message": "На паузе"
+  },
+  "popupToggleLabel": {
+    "message": "Включить автоматический пропуск"
+  },
+  "popupAutomatic": {
+    "message": "Автоматический пропуск"
+  },
+  "popupWhenAvailable": {
+    "message": "Когда появляется кнопка пропуска"
+  },
+  "popupAdsSkipped": {
+    "message": "нажатий через Chrome"
+  },
+  "popupBrowserOnly": {
+    "message": "В этом браузере"
+  },
+  "popupTotalSkipped": {
+    "message": "НАЖАТИЯ CHROME"
+  },
+  "popupCountDescription": {
+    "message": "Отправленные нажатия, а не подтверждённые пропуски"
+  },
+  "popupExplanation": {
+    "message": "Срабатывает только после появления штатной кнопки пропуска YouTube."
+  },
+  "popupLocalOnly": {
+    "message": "Только локально"
+  },
+  "popupPageStatus": {
+    "message": "На этой вкладке"
+  },
+  "popupChecking": {
+    "message": "Проверяю…"
+  },
+  "popupDiagnosticPaused": {
+    "message": "Автоматический пропуск выключен"
+  },
+  "popupNavigating": {
+    "message": "Жду загрузки страницы с видео"
+  },
+  "popupBackground": {
+    "message": "Вкладка с видео скрыта или свёрнута"
+  },
+  "popupNoPlayer": {
+    "message": "Видеоплеер ещё не найден"
+  },
+  "popupNoAd": {
+    "message": "Реклама сейчас не обнаружена"
+  },
+  "popupClickSent": {
+    "message": "Нажатие отправлено — жду пропуска"
+  },
+  "popupIgnored": {
+    "message": "После нажатий реклама продолжается"
+  },
+  "popupStorageError": {
+    "message": "Ошибка настроек — перезагрузи расширение"
+  },
+  "popupRefresh": {
+    "message": "Открой YouTube и обнови вкладку"
+  },
+  "popupWaiting": {
+    "message": "Жду кнопку «Пропустить»"
+  },
+  "popupHidden": {
+    "message": "Кнопка пропуска скрыта"
+  },
+  "popupCovered": {
+    "message": "Кнопку пропуска перекрывает другой элемент"
+  },
+  "popupDisabled": {
+    "message": "Кнопка пропуска ещё недоступна"
+  },
+  "popupOffscreen": {
+    "message": "Кнопка пропуска вне видимой области"
+  },
+  "popupPointerDisabled": {
+    "message": "Кнопка пока не принимает нажатия"
+  },
+  "popupCountdown": {
+    "message": "Жду окончания обратного отсчёта"
+  },
+  "popupNativeSending": {
+    "message": "Chrome отправляет нажатие"
+  },
+  "popupDebuggerUnavailable": {
+    "message": "Ввод Chrome недоступен. Закрой DevTools, затем выключи и включи расширение."
+  },
+  "popupNativeError": {
+    "message": "Ошибка ввода Chrome. Автоматические попытки остановлены."
+  },
+  "popupBlocked": {
+    "message": "YouTube заблокировал просмотр. Автонажатие выключено."
+  },
+  "popupNativeNotice": {
+    "message": "Экспериментальный ввод. При нажатии Chrome показывает уведомление об отладке. Разрешение debugger позволяет читать и изменять страницы; эта сборка работает только с видимой выбранной вкладкой YouTube и не активирует окна. Совместимость с YouTube не гарантируется."
+  },
+  "popupRetrying": {
+    "message": "Временный сбой нажатия — скоро повторю"
+  },
+  "popupSettling": {
+    "message": "Кнопка найдена — готовлю нажатие"
+  },
+  "popupInactiveTab": {
+    "message": "В этом окне выбрана другая вкладка"
+  },
+  "popupMinimized": {
+    "message": "Окно с видео свёрнуто"
+  },
+  "popupPageLoading": {
+    "message": "Жду окончания загрузки страницы"
+  },
+  "popupPageChanged": {
+    "message": "Страница изменилась — проверяю новый ролик"
+  },
+  "popupStaleControl": {
+    "message": "Кнопка изменилась — проверяю заново"
+  },
+  "popupDiscardedTab": {
+    "message": "Chrome выгрузил вкладку — обнови её"
+  },
+  "popupNotYouTube": {
+    "message": "Выбранная страница больше не YouTube"
+  },
+  "popupVerificationTimeout": {
+    "message": "Страница не ответила на проверку кнопки"
+  },
+  "popupScriptUnavailable": {
+    "message": "Связь со страницей потеряна — обнови YouTube"
+  },
+  "popupVersionMismatch": {
+    "message": "Перезагрузи расширение, затем обнови YouTube"
+  }
 }
